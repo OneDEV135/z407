@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11131a" />
+    <title>Z407 Remote</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">Z</span><span>Z407 Remote</span></div>
+        <div id="connectionBadge" class="badge offline"><span class="dot"></span><span id="connectionText">Not connected</span></div>
+      </header>
+
+      <!-- <section class="hero">
+        <div>
+          <p class="eyebrow">Bluetooth Low Energy controller</p>
+          <h1>Your sound,<br /><em>within reach.</em></h1>
+          <p class="lede">A clean, direct remote for your Logitech Z407. Connect over Web Bluetooth and keep the volume within reach.</p>
+        </div>
+        <div class="hero-orb" aria-hidden="true"><span class="orb-ring ring-one"></span><span class="orb-ring ring-two"></span><span class="orb-core">Z407</span></div>
+      </section> -->
+
+      <section id="browserNotice" class="notice hidden"></section>
+
+      <section class="remote-card">
+        <div class="card-heading">
+          <div><p class="eyebrow">Control deck</p><h2>Speaker controls</h2></div>
+          <button id="connectButton" class="primary-button">Connect speaker <span>↗</span></button>
+        </div>
+
+        <div class="volume-panel">
+          <div class="volume-label"><span>Master volume</span><span class="mono">BLE / Z407</span></div>
+          <div class="volume-controls">
+            <button class="round-button" data-command="volumeDown" aria-label="Volume down">−</button>
+            <div class="volume-meter"><div class="meter-track"><div class="meter-fill"></div></div><span class="meter-caption">Use the speaker dial for exact level</span></div>
+            <button class="round-button" data-command="volumeUp" aria-label="Volume up">+</button>
+          </div>
+        </div>
+
+        <div class="control-grid">
+          <section class="control-group"><p class="group-title">Bass</p><div class="button-row"><button class="control-button" data-command="bassDown">Bass down <span>−</span></button><button class="control-button" data-command="bassUp">Bass up <span>+</span></button></div></section>
+          <section class="control-group"><p class="group-title">Playback</p><div class="button-row"><button class="control-button wide" data-command="previous">↶ Previous</button><button class="control-button play" data-command="playPause">Play / pause <span>⏯</span></button><button class="control-button wide" data-command="next">Next ↷</button></div></section>
+          <section class="control-group"><p class="group-title">Input source</p><div class="source-row"><button class="source-button" data-command="bluetooth"><span class="source-icon">◉</span>Bluetooth</button><button class="source-button" data-command="aux"><span class="source-icon">◌</span>AUX</button><button class="source-button" data-command="usb"><span class="source-icon">▣</span>USB</button></div></section>
+        </div>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="utility-card"><div><p class="eyebrow">Quick actions</p><h3>Pair a new device</h3><p class="muted">Make the Z407 discoverable for a new Bluetooth connection.</p></div><button class="secondary-button" data-command="pair">Enable pairing <span>↗</span></button></div>
+        <div class="utility-card danger-card"><div><p class="eyebrow">System</p><h3>Factory reset</h3><p class="muted">Restore the speaker to its factory defaults.</p></div><button class="secondary-button danger" data-command="reset">Reset speaker</button></div>
+      </section>
+
+      <section class="activity-card"><div class="activity-heading"><div><p class="eyebrow">Activity</p><h3>Connection log</h3></div><button id="clearLog" class="text-button">Clear</button></div><div id="log" class="log" aria-live="polite"><div class="log-entry"><span class="log-time">--:--:--</span><span>Ready to connect to a Z407 speaker.</span></div></div></section>
+      <footer><span>Web Bluetooth API</span><span>·</span><span>Protocol v1</span><span>·</span><span>All commands stay local in your browser</span></footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
