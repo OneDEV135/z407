@@ -12,6 +12,10 @@ py -m http.server 8080
 
 Open `http://localhost:8080`. Click **Connect speaker**, select the Z407, and keep the speaker available for a new BLE connection.
 
+## Attribution
+
+Based on reverse-engineering done by [freundTech](https://github.com/freundTech/logi-z407-reverse-engineering)
+
 ## Implementation notes
 
 - Filters device discovery by the documented `fdc2` service UUID.
