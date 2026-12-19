@@ -16,6 +16,8 @@ Open `http://localhost:8080`. Click **Connect speaker**, select the Z407, and ke
 
 Based on reverse-engineering done by [freundTech](https://github.com/freundTech/logi-z407-reverse-engineering)
 
+Code mostly written by AI, reviewed and modified by human. 
+
 ## Implementation notes
 
 - Filters device discovery by the documented `fdc2` service UUID.

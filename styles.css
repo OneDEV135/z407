@@ -21,7 +21,18 @@ body {
     background: radial-gradient(circle at 88% 8%, #263022 0, transparent 25rem), var(--bg);
     color: var(--text);
     font-family: var(--display);
-    min-height: 100vh
+    min-height: 100vh;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: transparent;
+}
+::-webkit-scrollbar-thumb{
+    background-color: var(--panel-2);
+    /* border-radius: 5px; */
 }
 
 .shell {
@@ -446,6 +457,10 @@ footer {
     color: #636b78;
     font: 10px var(--mono);
     margin-top: 28px
+}
+footer a{
+    color: #636b78;
+
 }
 
 .danger-card {
